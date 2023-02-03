@@ -13,19 +13,21 @@ knitr::opts_chunk$set(echo = TRUE,
 
 Who works with survey data? Cool! Well I'm interested if you've used these techniques before or if not, hopefully these techniques will be useful to you.
 
+The inherent benefit of quantitative text analysis is that it is highly scalable. With the right computational techniques, massive quantities of text can be mined and analyzed many, many orders of magnitude faster than it would take a human to do the same task. 
+
+The downside, is that human language is inherently nuanced, and computers (as you may have noticed) think very differently than we do. In order for an analysis to capture this nuance, the tools and techniques for text analysis need to be set up with care, especially when the analysis becomes more complex.
+
 There are a number of different types of text analysis. In this lesson we will show some simple examples of two: word frequency, and HOPEFULLY sentiment analysis. Maybe some word clouds. 
 
 Much of the information covered in this chapter is based on Text Mining with R: A Tidy Approach by Julia Silge and David Robinson. This is a great book if you want to go deeper into text analysis.
 
 In general, Text mining is the process by which unstructured text is transformed into a structured format to prepare it for analysis.
 
-This can range from the simple techniques we us in this lesson, to much more complicated processes such as using OCR (optical character recognition) to scan and extract text from pdfs, or web scraping.
+This can range from the simple techniques we use in this lesson, to much more complicated processes such as using OCR (optical character recognition) to scan and extract text from pdfs, or web scraping.
 
-Once text is in a structured format, analysis can be performed on it. 
+The big takeaway I want to impart to all of you today is: once text is in a structured format, analysis can be performed on it. 
 
-The inherent benefit of quantitative text analysis is that it is highly scalable. With the right computational techniques, massive quantities of text can be mined and analyzed many, many orders of magnitude faster than it would take a human to do the same task. 
-
-The downside, is that human language is inherently nuanced, and computers (as you may have noticed) think very differently than we do. In order for an analysis to capture this nuance, the tools and techniques for text analysis need to be set up with care, especially when the analysis becomes more complex.
+And we'll be practicing some techniques today to get unstructured text into a structured format. 
 
 Ok well let's start with our examples. 
 
