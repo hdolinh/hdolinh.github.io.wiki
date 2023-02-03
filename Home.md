@@ -76,7 +76,7 @@ So we are going to be working in the “tidy text format.” And this format say
 
 First, let’s create a data frame with responses to question 3, with the one token per row. 
 
-We use the unnest_tokens function from tidytext, after selecting columns of interest.
+We use the unnest_tokens function from tidytext, after selecting columns of interest. Let's look at the help page of `unnest_tokens`
 
 ```{r unnest tokens q3}
 q3 <- survey_joined %>% 
@@ -163,7 +163,7 @@ stop_words_full <- rbind(stop_words, custom_words)
 
 Ok, so we found the most common words in survey question responses that came to us in a data frame structure. What if we wanted to find the most common occurring words in a pdf file? This is unstructured text! 
 
-Before we get the pdf file that we'll be working with, let's go back to our load libraries chunk. We need to add two libraries.
+Before we get the pdf file that we'll be working with, let's go back to our load libraries chunk. We need to add two libraries: `pdftools` and `stringr`
 
 # Unstructured text 
 
